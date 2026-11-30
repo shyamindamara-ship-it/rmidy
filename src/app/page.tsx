@@ -399,11 +399,11 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-[#C8A96A]/15 bg-[#0D1F16] py-7 sm:py-8 text-xs text-[#8CA492]">
-        <div className="mx-auto flex max-w-6xl items-center justify-center px-4 sm:px-6 text-center">
-          <p className="tracking-wider uppercase text-[10px] sm:text-[11px]">
-            Copyright © 2026 Rmidy. All rights reserved.
-          </p>
-        </div>
+          <div className="mx-auto flex max-w-6xl items-center justify-center px-4 sm:px-6 text-center">
+            <p className="tracking-wider uppercase text-[10px] sm:text-[11px]">
+              Copyright © 2026 Rmidy. All rights reserved.
+            </p>
+          </div>
       </footer>
     </div>
   );
