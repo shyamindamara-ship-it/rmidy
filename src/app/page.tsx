@@ -79,9 +79,7 @@ export default function Home() {
             <span className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border border-[#C8A96A]/45 bg-[#1B3B2B] text-[#D9BE84] transition-transform group-hover:scale-105">
               <RmidyLeafMark className="h-4 w-4 sm:h-5 sm:w-5" />
             </span>
-            <span className="font-serif text-xl sm:text-2xl font-semibold leading-none tracking-wide text-[#FAF9F6]">
-              Rmidy
-            </span>
+            <RmidySignature className="h-8 sm:h-9 w-auto text-[#D9BE84]" />
           </a>
 
           <a
@@ -401,11 +399,11 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-[#C8A96A]/15 bg-[#0D1F16] py-7 sm:py-8 text-xs text-[#8CA492]">
-          <div className="mx-auto flex max-w-6xl items-center justify-center px-4 sm:px-6 text-center">
-            <p className="tracking-wider uppercase text-[10px] sm:text-[11px]">
-              Copyright © 2026 Rmidy. All rights reserved.
-            </p>
-          </div>
+        <div className="mx-auto flex max-w-6xl items-center justify-center px-4 sm:px-6 text-center">
+          <p className="tracking-wider uppercase text-[10px] sm:text-[11px]">
+            Copyright © 2026 Rmidy. All rights reserved.
+          </p>
+        </div>
       </footer>
     </div>
   );
