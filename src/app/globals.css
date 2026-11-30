@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+
+  /* Rmidy Brand Palette (extracted from pitch template) */
+  --color-pine-950: #0d1f16;
+  --color-pine-900: #132a1e;
+  --color-pine-800: #1b3b2b;
+  --color-pine-700: #254d38;
+  --color-sage-500: #4a6b53;
+  --color-sage-300: #8ca492;
+
+  --color-cream-50: #faf9f6;
+  --color-cream-100: #f7f5ef;
+  --color-cream-200: #ede8dc;
+
+  --color-gold-300: #e5cf9b;
+  --color-gold-400: #d9be84;
+  --color-gold-500: #c8a96a;
+  --color-gold-600: #a8894b;
+
+  --color-slate-blue: #7d96c4;
+  --color-navy-900: #103766;
+  --color-citrus-500: #d97724;
+  --color-citrus-400: #e5a93c;
+}
+
+@layer utilities {
+  .gold-gradient-text {
+    background: linear-gradient(135deg, #f3e5c2 0%, #c8a96a 50%, #a8894b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gold-ring-glow {
+    box-shadow:
+      0 0 0 1px rgba(200, 169, 106, 0.35),
+      0 24px 60px -12px rgba(0, 0, 0, 0.55),
+      0 0 50px -10px rgba(200, 169, 106, 0.18);
+  }
+}
