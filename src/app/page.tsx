@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   CitrusBlossomIcon,
   DropletIcon,
@@ -399,11 +400,25 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-[#C8A96A]/15 bg-[#0D1F16] py-7 sm:py-8 text-xs text-[#8CA492]">
-          <div className="mx-auto flex max-w-6xl items-center justify-center px-4 sm:px-6 text-center">
-            <p className="tracking-wider uppercase text-[10px] sm:text-[11px]">
-              Copyright © 2026 Rmidy. All rights reserved.
-            </p>
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 px-4 sm:px-6 text-center">
+          <div className="flex flex-wrap items-center justify-center gap-5 text-[11px] uppercase tracking-wider">
+            <Link
+              href="/privacy-policy"
+              className="hover:text-[#D9BE84] transition-colors"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href="/cookie-policy"
+              className="hover:text-[#D9BE84] transition-colors"
+            >
+              Cookie Policy
+            </Link>
           </div>
+          <p className="tracking-wider uppercase text-[10px] sm:text-[11px]">
+            Copyright © 2026 Rmidy. All rights reserved.
+          </p>
+        </div>
       </footer>
     </div>
   );
