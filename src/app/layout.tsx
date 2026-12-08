@@ -32,7 +32,10 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${cormorant.variable} ${jakarta.variable} scroll-smooth antialiased`}
     >
-      <body className="min-h-screen bg-[#132A1E] text-[#FAF9F6] font-sans selection:bg-[#C8A96A]/30 selection:text-[#FAF9F6]">
+      <body
+        suppressHydrationWarning
+        className="min-h-screen bg-[#132A1E] text-[#FAF9F6] font-sans selection:bg-[#C8A96A]/30 selection:text-[#FAF9F6]"
+      >
         {children}
       </body>
     </html>

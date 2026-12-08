@@ -111,7 +111,7 @@ export default function Home() {
               <div className="relative w-full max-w-xl">
                 <div className="relative aspect-[16/10] lg:aspect-[5/4] overflow-hidden rounded-2xl sm:rounded-3xl gold-ring-glow bg-[#0D1F16]">
                   <Image
-                    src="/images/rmidy-hero.jpg"
+                    src="/images/rmidy-hero-v2.jpg"
                     alt="Rmidy My Calm Oil — Dark emerald glass dropper bottle surrounded by Swiss pine branches and white citrus blossoms"
                     fill
                     priority

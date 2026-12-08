@@ -82,8 +82,8 @@ export default function PrivacyPolicyPage() {
                 <div className="rounded-xl border border-[#C8A96A]/35 bg-[#F7F5EF] p-4 text-sm text-[#132A1E]">
                   <p className="font-semibold">Rmidy</p>
                   <p>Owned by Claudia Hoang</p>
-                  <p>Albrecht-Duerer-Str. 61</p>
-                  <p>Friedrichshafen</p>
+                  {/* <p>Albrecht-Duerer-Str. 61</p>
+                  <p>Friedrichshafen</p> */}
                   <p>Germany</p>
                   <p className="mt-2">
                     Email:{" "}
